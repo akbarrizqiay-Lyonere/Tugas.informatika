@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+<div class="topbar">
+  <h2>🌱 Smart Plant</h2>
+  <button onclick="logout()">Logout</button>
+</div>
+
+<div class="container">
+
+  <div class="card">
+    <h3 id="soil">Loading...</h3>
+    <p id="status">...</p>
+
+    <div class="bar"><div id="fill"></div></div>
+
+    <button class="on" onclick="onPump()">ON</button>
+    <button class="off" onclick="offPump()">OFF</button>
+  </div>
+
+  <div class="card">
+    <canvas id="chart"></canvas>
+  </div>
+
+</div>
+
+<div class="footer">By Nabila🚀</div>
+
+<script src="script.js"></script>
+</body>
+</html>
